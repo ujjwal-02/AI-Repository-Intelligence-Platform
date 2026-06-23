@@ -1,0 +1,367 @@
+{
+  "Foundation": {
+    "label": "Foundation",
+    "icon": "AccountBalance",
+    "dependencies": [],
+    "releaseBranch": "foundation-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "bitbucket": {
+      "repo": "foundation-platform",
+      "path": "candidate-build/foundation/cb.properties"
+    },
+    "trigger": "foundation-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "foundation-platform"
+    }
+  },
+  "Foundation_UI": {
+    "label": "Foundation UI",
+    "icon": "Palette",
+    "dependencies": [
+      "Foundation",
+      "Foundation_UI_Lib"
+    ],
+    "releaseBranch": "foundation-ui-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": null,
+    "bitbucket": {
+      "repo": "foundation-platform",
+      "path": "candidate-build/foundation-ui/cb.properties"
+    },
+    "trigger": "foundation-ui-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "logout-ui"
+    }
+  },
+  "Foundation_UI_Lib": {
+    "label": "Foundation UI Lib",
+    "icon": "Code",
+    "dependencies": [],
+    "releaseBranch": "foundation-ui-dev",
+    "isLib": true,
+    "hasHdfcExt": false,
+    "cbVersion": null,
+    "bitbucket": {
+      "repo": "foundation-platform",
+      "path": "candidate-build/foundation-ui-libs/cb.properties"
+    },
+    "trigger": "foundation-ui-libs-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": null
+    }
+  },
+  "BFS_CORE": {
+    "label": "BFS Core",
+    "icon": "Schema",
+    "dependencies": [
+      "Foundation"
+    ],
+    "releaseBranch": "bfs-core-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "3.24.0-core-cb",
+    "bitbucket": {
+      "repo": "bfs-platform",
+      "path": "candidate-build/bfs-core/cb.properties"
+    },
+    "trigger": "bfs-core-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "fact-management"
+    }
+  },
+  "BFS": {
+    "label": "BFS",
+    "icon": "BusinessCenter",
+    "dependencies": [
+      "BFS_CORE",
+      "Foundation_UI",
+      "BFS_UI_Lib"
+    ],
+    "releaseBranch": "bfs-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "0.462.0-cb",
+    "bitbucket": {
+      "repo": "bfs-platform",
+      "path": "candidate-build/bfs/cb.properties"
+    },
+    "trigger": "bfs-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "bfs-maintenance-ui"
+    }
+  },
+  "BFS_UI_Lib": {
+    "label": "BFS UI Lib",
+    "icon": "Code",
+    "dependencies": [
+      "Foundation_UI"
+    ],
+    "releaseBranch": "bfs-dev",
+    "isLib": true,
+    "hasHdfcExt": false,
+    "cbVersion": "0.22.0-lib-cb",
+    "bitbucket": {
+      "repo": "bfs-platform",
+      "path": "candidate-build/bfs-ui/cb.properties"
+    },
+    "trigger": "bfs-ui-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": null
+    }
+  },
+  "Rules": {
+    "label": "Rules Engine",
+    "icon": "FactCheck",
+    "dependencies": [
+      "Rules_Client",
+      "Foundation",
+      "Rules_UI_Lib"
+    ],
+    "releaseBranch": "rules-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "169.0.0-cb",
+    "bitbucket": {
+      "repo": "rules-platform",
+      "path": "candidate-build/rules/cb.properties"
+    },
+    "trigger": "rules-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "rules-maintenance-ui"
+    }
+  },
+  "Rules_Client": {
+    "label": "Rules Client",
+    "icon": "Gavel",
+    "dependencies": [],
+    "releaseBranch": "rules-client-dev",
+    "isLib": true,
+    "hasHdfcExt": false,
+    "cbVersion": "4.9.0-client-cb",
+    "bitbucket": {
+      "repo": "rules-platform",
+      "path": "candidate-build/rules-client/cb.properties"
+    },
+    "trigger": "rules-client-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": "rules-shared-ui"
+    }
+  },
+  "Rules_UI_Lib": {
+    "label": "Rules UI Lib",
+    "icon": "Code",
+    "dependencies": [
+      "Foundation_UI_Lib"
+    ],
+    "releaseBranch": "rules-dev",
+    "isLib": true,
+    "hasHdfcExt": false,
+    "cbVersion": "0.39.1-lib-cb",
+    "bitbucket": {
+      "repo": "rules-platform",
+      "path": "candidate-build/rules-ui/cb.properties"
+    },
+    "trigger": "rules-ui-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": null
+    }
+  },
+  "Alert": {
+    "label": "Alert",
+    "icon": "NotificationsActive",
+    "dependencies": [
+      "Foundation"
+    ],
+    "releaseBranch": "alert-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": null,
+    "bitbucket": {
+      "repo": "alert-platform",
+      "path": "candidate-build/alert/cb.properties"
+    },
+    "trigger": "alert-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "alert"
+    }
+  },
+  "App_Security": {
+    "label": "App Security",
+    "icon": "Shield",
+    "dependencies": [
+      "Foundation"
+    ],
+    "releaseBranch": "app-security-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": null,
+    "bitbucket": {
+      "repo": "app-security-platform",
+      "path": "candidate-build/app-security/cb.properties"
+    },
+    "trigger": "app-security-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "app-security-maintenance-ui"
+    }
+  },
+  "Worklist": {
+    "label": "Worklist",
+    "icon": "Assignment",
+    "dependencies": [
+      "Foundation",
+      "Foundation_UI",
+      "Worklist_UI_Lib"
+    ],
+    "releaseBranch": "worklist-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "4.13.0-cb",
+    "bitbucket": {
+      "repo": "worklist-platform",
+      "path": "candidate-build/worklist/cb.properties"
+    },
+    "trigger": "worklist-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "worklist-ui"
+    }
+  },
+  "Worklist_UI_Lib": {
+    "label": "Worklist UI Lib",
+    "icon": "Code",
+    "dependencies": [
+      "Foundation_UI_Lib"
+    ],
+    "releaseBranch": "worklist-dev",
+    "isLib": true,
+    "hasHdfcExt": true,
+    "cbVersion": "0.9.0-lib-cb",
+    "bitbucket": {
+      "repo": "worklist-platform",
+      "path": "candidate-build/worklist-ui-libs/cb.properties"
+    },
+    "trigger": "worklist-ui-libs-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": null
+    }
+  },
+  "Epricing": {
+    "label": "EPricing",
+    "icon": "PriceChange",
+    "dependencies": [
+      "BFS",
+      "BFS_CORE",
+      "Rules",
+      "Rules_UI_Lib",
+      "Foundation",
+      "Foundation_UI",
+      "Foundation_UI_Lib",
+      "Worklist",
+      "App_Security",
+      "Epricing_Libs"
+    ],
+    "releaseBranch": "epricing-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "0.220.0-cb",
+    "bitbucket": {
+      "repo": "epricing-platform",
+      "path": "candidate-build/epricing/cb.properties"
+    },
+    "trigger": "epricing-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "epricing-maintenance-ui"
+    }
+  },
+  "Epricing_Impl": {
+    "label": "EPricing Impl",
+    "icon": "Build",
+    "dependencies": [
+      "BFS",
+      "BFS_CORE",
+      "Rules",
+      "Rules_UI_Lib",
+      "Foundation",
+      "Foundation_UI",
+      "Foundation_UI_Lib",
+      "Worklist",
+      "App_Security",
+      "Epricing_Libs",
+      "Epricing"
+    ],
+    "releaseBranch": "epricing-impl-dev",
+    "isLib": false,
+    "hasHdfcExt": false,
+    "cbVersion": "0.178.0-cb",
+    "bitbucket": {
+      "repo": "epricing-implementation-platform",
+      "path": "candidate-build/epricing-implementation/cb.properties"
+    },
+    "trigger": "epricing-implementation-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "epricing-impl-maintenance-ui"
+    }
+  },
+  "Epricing_Libs": {
+    "label": "EPricing Libraries",
+    "icon": "Inventory",
+    "dependencies": [
+      "Foundation_UI_Lib"
+    ],
+    "releaseBranch": "epricing-dev",
+    "isLib": true,
+    "hasHdfcExt": true,
+    "cbVersion": "0.8.0-lib-cb",
+    "bitbucket": {
+      "repo": "epricing-platform",
+      "path": "candidate-build/epricing-libs/cb.properties"
+    },
+    "trigger": "epricing-libs-candidate-build-apply",
+    "packages": {
+      "repo": "npm",
+      "package": null
+    }
+  },
+  "Origination": {
+    "label": "Origination",
+    "icon": "Dashboard",
+    "dependencies": [
+      "Foundation",
+      "Foundation_UI",
+      "Rules",
+      "Worklist",
+      "App_Security",
+      "Alert",
+      "BFS"
+    ],
+    "isLib": false,
+    "releaseBranch": "origination-dev",
+    "hasHdfcExt": false,
+    "cbVersion": null,
+    "bitbucket": {
+      "repo": "origination-platform",
+      "path": "candidate-build/origination/cb.properties"
+    },
+    "trigger": "origination-candidate-build-apply",
+    "packages": {
+      "repo": "docker",
+      "package": "origination-ui"
+    }
+  }
+}
